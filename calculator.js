@@ -1,7 +1,21 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-const num1 = Number(process.argv[2]);
-const num2 = Number(process.argv[3]);
+const a = Number(process.argv[2]);
+const b = Number(process.argv[3]);
 const operation = process.argv[4];
-console.log(num1, num2, operation);
+function calculate(operation, a, b) {
+    switch (operation) {
+        case "add":
+            return a + b;
+        case "subtract":
+            return a - b;
+        case "multiply":
+            return a * b;
+        case "divide":
+            return a / b;
+        default:
+            return 0;
+    }
+}
+console.log(calculate(operation, a, b));
 //# sourceMappingURL=calculator.js.map
